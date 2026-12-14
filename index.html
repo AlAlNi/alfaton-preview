@@ -113,17 +113,89 @@ dialog::backdrop{background:#0009}dialog p{margin:15px 0;color:var(--muted)}
 @media(min-width:650px){.d2 main{align-items:start}.d2 .hero{position:sticky;top:0}.d2 section{padding-bottom:8px}.d2 footer{margin-top:0}.d2 .hero .visual{max-width:530px;margin-inline:auto}.d2 .intro{padding-left:4%}.d2 nav button{font-size:14px}}
 @media(min-width:650px) and (max-width:850px){.d2 nav button{font-size:11px;padding:0 4px}}
 .d2 .intro .pick{margin-top:12px;height:45px;cursor:pointer}.d2 section footer{width:100%;padding:0;margin-top:12px}
+body.d2{--ink:#101c30;--accent:#245af3;--card:#eff3f9;font-family:Arial,sans-serif}
+body.d2>div:first-child{display:none}
+.d2 header{border:0}.d2 .intro{padding-top:8px}.d2 h1{font-size:clamp(26px,7.25vw,41px);letter-spacing:-.06em;max-width:none}
+.d2 .intro .pick{background:white;border:0;padding:0;height:34px;margin:8px 0 0;gap:10px;justify-content:flex-start}
+.d2 .pick b{flex:none;font-size:15px}.pick svg{color:var(--accent);width:19px}
+#whole{border-radius:18px;background:#121d30}#whole span{background:#101b32de;color:white;font-size:11px}#whole svg{display:block}
+.d2 .photos .target{background:#fff;border-radius:13px}.photos .target svg{display:block}
+.photos .target span{padding:10px 8px}.photos strong{display:flex;align-items:center;gap:4px;color:var(--ink)}
+.photos strong:before{content:'';width:16px;height:13px;border-radius:4px;background:linear-gradient(123deg,transparent 40%,#ffffff52 42%,#ffffff1f 62%,transparent 63%),var(--chip)}
+.photos .target[aria-pressed=true] strong{color:var(--accent)}
+.comparison{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;padding:2px 0 4px}
+.comparison b{font-size:16px;letter-spacing:-.6px}
+#compare{display:flex;align-items:center;gap:2px;padding:3px;background:#edf1f7;color:#516078;border-radius:30px}
+#compare em{font:600 12px Arial;padding:8px 14px;border-radius:20px}
+#compare[aria-pressed=false] em:last-child,#compare[aria-pressed=true] em:first-child{background:white;color:var(--accent);box-shadow:0 1px 5px #10255022}
+.before #scene path,.before .target path{fill-opacity:0!important}
+.before #whole span{background:white;color:#121d30}
+@media(max-width:359px){.photos strong:before{width:10px}.photos .target span{padding:9px 4px}.comparison b{font-size:14px}#compare em{padding:8px 10px}.d2 .pick b{font-size:13px}}
+.d2 #items > div a{border-radius:30px;padding:12px 18px}.d2 #items > div{min-height:57px}
+.d2 .photos .pct{border-radius:15px}.d2 .shade button{height:62px;padding:0}.d2 .shade i{width:80%;height:23px}
+@media(max-width:480px){.photos .target span{font-size:clamp(10px,2.8vw,12px);padding:11px 5px}.photos strong:before{width:12px}.photos strong{gap:3px}}
+@media(max-width:350px){.photos strong:before{width:8px}.photos .target span{padding:10px 3px;letter-spacing:-.4px}}
+body.d2{--ink:#1d1d1f;--accent:#0066cc;--muted:#646469;--line:#e5e5e7;--bg:#f5f5f7;--card:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.d2 header{height:58px;padding:0 4.6%}.logo{font-size:20px;letter-spacing:-1px}.logo i{height:17px;width:21px}
+.d2 header small{background:#e6e6eb!important;color:#505055!important;font-size:11px;font-weight:500}
+#menu{width:44px;height:44px;display:grid;place-items:center;margin-right:-10px}
+.d2 .hero{position:relative;overflow:visible;top:auto}
+.d2 .intro{padding:10px 4.6% 16px;text-align:center}
+.d2 h1{font-size:clamp(25px,7.5vw,40px);margin:auto;max-width:none;font-weight:650;letter-spacing:-.055em}
+.d2 h1 span{color:#737378}
+.d2 .intro .pick{height:44px;background:white;border-radius:30px;margin:14px auto 0;width:fit-content;padding:0 15px;box-shadow:0 1px 3px #00000009;max-width:100%}
+.d2 .pick b{font-size:clamp(12px,3.5vw,15px);font-weight:550}
+.photos{gap:12px;width:91%;max-width:600px}
+#whole{border-radius:23px;box-shadow:0 8px 18px -12px #12192755}
+#whole span{top:10px;left:10px;background:#ffffffdc;backdrop-filter:blur(12px);color:#17171a;font-size:12px;font-weight:550;padding:7px 12px}
+#whole:after,.photos .target:after{border:none}
+.comparison{padding:0 2px}.comparison b{font-size:16px}
+#compare{background:#e6e6eb;padding:3px;min-height:44px}#compare em{font:550 14px/18px inherit;font-family:inherit;font-size:14px;padding:10px 18px}
+#compare[aria-pressed=false] em:last-child,#compare[aria-pressed=true] em:first-child{color:var(--ink);box-shadow:0 1px 4px #0002}
+.zonesTitle{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;margin:0 1px -4px}
+.zonesTitle h2,footer h2{font-size:clamp(18px,5vw,23px);letter-spacing:-.045em;margin:0;font-weight:650}
+#clear,#none{color:var(--accent);font-size:13px;font-weight:500;min-height:44px}
+.d2 .photos .target{border-radius:18px;box-shadow:0 2px 7px #00000007}
+.d2 .photos .target span{font-size:clamp(12px,3.4vw,15px);padding:11px 12px;letter-spacing:-.03em;line-height:1.2;font-weight:550}
+.d2 .target strong{position:absolute;top:8px;right:8px;background:#fffe;font-size:12px;padding:5px 8px;border-radius:22px;backdrop-filter:blur(12px);gap:5px}
+.d2 .target strong:before{width:12px;height:12px;border-radius:50%}
+.d2 .photos .target[aria-pressed=true]{background:white;color:var(--accent)}
+.d2 .photos .pct{border:0;background:white;border-radius:20px;padding:2px 12px 14px}
+.pct:before{background:white;border:0}
+.d2 .shade button,.d2 .shade button.on{height:70px;border:none;box-shadow:none;background:none;border-radius:16px;font-size:13px}
+.d2 .shade i{width:36px;height:36px;border-radius:50%;margin:3px auto 9px;box-shadow:inset 0 2px 4px #0003}
+.d2 .shade .on i{outline:2px solid var(--accent);outline-offset:3px}
+.photos .pct .hint{text-align:center;color:var(--muted)}
+.d2 section{padding:0 4.5% 100px}.d2 section footer{background:white;padding:20px 16px 12px;margin:22px auto 0;border-radius:22px;max-width:600px}
+#chosen{color:var(--muted);font-size:14px;margin:4px 0 15px}
+.d2 #items>div{min-height:64px;font-weight:500}
+.d2 #items>div a{min-height:44px;display:flex;align-items:center}
+.dock:not([hidden]):not(.empty){display:flex}
+.dock{display:none;align-items:center;justify-content:space-between;position:fixed;bottom:calc(12px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(93%,510px);padding:9px 10px 9px 22px;z-index:4;background:#ffffffde;backdrop-filter:blur(20px) saturate(165%);border:1px solid #fff;border-radius:42px;box-shadow:0 4px 24px #10152626}
+.dock small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+#jump{background:#0071e3;color:white;border-radius:32px;padding:0 19px;height:46px;font-weight:550}#jump span{margin-left:6px;font-size:18px}
+button:active{transform:scale(.98)}button{transition:transform .15s}
+html{scroll-padding-bottom:95px}
+@media(max-width:899px){.controls{display:none}.d2 main{display:block;padding-top:0}.d2 .intro{padding-top:5px}}
+@media(min-width:900px){.d2 main{grid-template-columns:55% 45%;padding-top:22px}.d2 .hero{position:sticky;top:20px}.d2 section{padding:0 7% 42px 3%}.controls{width:100%}.dock:not([hidden]):not(.empty){display:none}.d2 .intro{text-align:left;padding:6px 4.5% 24px}.d2 .intro .pick{margin-left:0}.d2 h1{margin-left:0;font-size:clamp(33px,3.4vw,42px)}.zonesTitle{margin-top:0}}
+@media(max-width:359px){.photos{gap:9px}.zonesTitle h2{font-size:17px}#clear{font-size:12px}.d2 .photos .target span{padding:10px 8px}.d2 .shade i{width:30px;height:30px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.dock{position:static;transform:none;margin:18px auto 4px;width:91%;max-width:600px;box-shadow:0 2px 9px #1015260a}
+.d2 section{padding-bottom:28px}
+#compare em{font-weight:550}
+.d2 footer h2{font-size:21px}
+@media(min-width:900px){.d2 main{padding-bottom:32px}}
 </style>
-<body class="d2"><div style="background:#eff5ff;color:#234991;text-align:center;font-size:13px;padding:9px">Демо для согласования · Переходы на Ozon отключены</div><header><div class="logo"><i></i>АльфаТон</div><button id="menu" aria-label="Как пользоваться каталогом"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.4"/></svg></button></header>
+<body class="d2"><div style="background:#eff5ff;color:#234991;text-align:center;font-size:13px;padding:9px">Демо для согласования · Переходы на Ozon отключены</div><header><div class="logo"><i></i>АльфаТон</div><small style="margin-left:auto;margin-right:12px;color:#245af3;background:#eff4ff;padding:5px 9px;border-radius:14px">Демо</small><button id="menu" aria-label="Как пользоваться каталогом"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.4"/></svg></button></header>
 <main><div class="hero"><div class="intro"><h1></h1><label class="pick"><b></b><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Автомобиль"></select></label></div>
-<div class="photos"><button id="whole" aria-label="Все стёкла"><svg viewBox="0 0 1774 887"><g id="scene"><image id="fullcar" width="1774" height="887"/><path d="M566 444 Q730 319 815 292 Q905 260 1027 256 L990 440 L653 470 Q623 409 566 455Z"/><path d="M1078 255 Q1240 251 1346 286 L1374 338 L1366 404 L1069 433Z M1370 291 L1490 361 Q1460 383 1425 393Z"/><path d="M446 449 C345 399 375 253 469 201 Q652 95 751 70 Q723 147 776 252 L492 442 Q473 454 446 449Z"/><path d="M1334 78 Q1432 104 1543 155 C1620 198 1671 326 1636 361 Q1605 357 1573 341 L1376 236 Q1371 124 1334 78Z"/></g></svg><span>Все стёкла</span></button><button class="target"><svg viewBox="487 191 601 318"><use href="#scene"/><path d="M566 444 Q730 319 815 292 Q905 260 1027 256 L990 440 L653 470 Q623 409 566 455Z" style="display:none"/></svg><span>Передние боковые<strong></strong></span></button><button class="target"><svg viewBox="956 179 595 314"><use href="#scene"/><path d="M1078 255 Q1240 251 1346 286 L1374 338 L1366 404 L1069 433Z M1370 291 L1490 361 Q1460 383 1425 393Z" style="display:none"/></svg><span>Задние боковые<strong></strong></span></button><button class="target"><svg viewBox="69 51 750 396"><image id="pic2" width="1774" height="887"/><path d="M141 343 Q156 267 213 153 Q219 145 231 144 Q439 127 653 143 Q673 143 679 159 Q734 280 747 344 Q746 356 705 354 Q420 360 159 351 Q142 350 141 343Z" style="display:inline"/></svg><span>Лобовое<strong></strong></span></button><button class="target"><svg viewBox="972 47 718 379"><use href="#pic2"/><path d="M1045 313 Q1069 220 1095 164 Q1099 159 1110 157 Q1320 134 1553 157 Q1564 158 1569 171 Q1604 264 1615 314 Q1614 323 1587 323 L1073 323 Q1047 323 1045 313Z" style="display:inline"/></svg><span>Заднее стекло<strong></strong></span></button></div><p class="note">Нажмите на фото и выберите светопропускание</p></div>
-<section><div class="pct" id="picker" hidden><div class="row"><b id="selected" aria-live="polite"></b><button id="none">Без плёнки</button></div><div class="shade"></div><div class="hint">Чем меньше процент, тем темнее плёнка</div></div></section></main>
-<footer><h2>Товары на Ozon</h2><div id="items" aria-live="polite"></div><button class="wb" disabled>Wildberries <span>Скоро</span></button></footer>
-<dialog><h2>Подбор тонировки</h2><p>Нажмите на крупный план стекла и выберите процент. Для одинакового оттенка по кругу нажмите на общую фотографию. Кнопка «Без плёнки» снимает тонировку с выбранной зоны.</p><p>Задние боковые и заднее стекло в каталоге представлены общим комплектом. Примерка иллюстративная.</p><p>ВАЗ-2106, LADA Granta седан и Hyundai Solaris II до рестайлинга. Изображение иллюстративное. Перед заказом сверьте кузов и комплектацию на Ozon.</p><button class="buy">Вернуться к подбору</button></dialog>
+<div class="photos"><button id="whole" aria-label="Все стёкла"><svg viewBox="0 0 1774 887"><g id="scene"><image id="fullcar" width="1774" height="887"/><path d="M566 444 Q730 319 815 292 Q905 260 1027 256 L990 440 L653 470 Q623 409 566 455Z"/><path d="M1078 255 Q1240 251 1346 286 L1374 338 L1366 404 L1069 433Z M1370 291 L1490 361 Q1460 383 1425 393Z"/><path d="M446 449 C345 399 375 253 469 201 Q652 95 751 70 Q723 147 776 252 L492 442 Q473 454 446 449Z"/><path d="M1334 78 Q1432 104 1543 155 C1620 198 1671 326 1636 361 Q1605 357 1573 341 L1376 236 Q1371 124 1334 78Z"/></g></svg><span>Все стёкла</span></button><div class="comparison"><b>Сравнить</b><button id="compare" aria-label="Показать без плёнки" aria-pressed="false"><em>До</em><em>После</em></button></div><button class="target"><svg viewBox="487 191 601 318"><use href="#scene"/><path d="M566 444 Q730 319 815 292 Q905 260 1027 256 L990 440 L653 470 Q623 409 566 455Z" style="display:none"/></svg><span>Передние боковые<strong></strong></span></button><button class="target"><svg viewBox="956 179 595 314"><use href="#scene"/><path d="M1078 255 Q1240 251 1346 286 L1374 338 L1366 404 L1069 433Z M1370 291 L1490 361 Q1460 383 1425 393Z" style="display:none"/></svg><span>Задние боковые<strong></strong></span></button><button class="target"><svg viewBox="69 51 750 396"><image id="pic2" width="1774" height="887"/><path d="M141 343 Q156 267 213 153 Q219 145 231 144 Q439 127 653 143 Q673 143 679 159 Q734 280 747 344 Q746 356 705 354 Q420 360 159 351 Q142 350 141 343Z" style="display:inline"/></svg><span>Лобовое<strong></strong></span></button><button class="target"><svg viewBox="972 47 718 379"><use href="#pic2"/><path d="M1045 313 Q1069 220 1095 164 Q1099 159 1110 157 Q1320 134 1553 157 Q1564 158 1569 171 Q1604 264 1615 314 Q1614 323 1587 323 L1073 323 Q1047 323 1045 313Z" style="display:inline"/></svg><span>Заднее стекло<strong></strong></span></button></div><p class="note">Нажмите на фото и выберите светопропускание</p></div>
+<section><div class="photos controls"></div><div class="pct" id="picker" hidden><div class="row"><b id="selected" aria-live="polite"></b><button id="none">Без плёнки</button></div><div class="shade"></div><div class="hint">Чем меньше процент, тем темнее плёнка</div></div></section></main>
+<footer><h2 tabindex="-1">Ваш выбор</h2><p id="chosen"></p><div id="items" aria-live="polite"></div><button class="wb" disabled>Wildberries <span>Скоро</span></button></footer>
+<div class="dock"><div><b id="total" aria-live="polite"></b><small>В подборке</small></div><button id="jump">К товарам <span>↓</span></button></div><dialog><h2>Подбор тонировки</h2><p>Нажмите на крупный план стекла и выберите процент. Для одинакового оттенка по кругу нажмите на общую фотографию. Кнопка «Без плёнки» снимает тонировку с выбранной зоны.</p><p>Задние боковые и заднее стекло в каталоге представлены общим комплектом. Примерка иллюстративная.</p><p>ВАЗ-2106, LADA Granta седан и Hyundai Solaris II до рестайлинга. Изображение иллюстративное. Перед заказом сверьте кузов и комплектацию на Ozon.</p><button class="buy">Вернуться к подбору</button></dialog>
 <script>
 const data={"ВАЗ-2106 · Жигули": {"0": {"5": "https://www.ozon.ru/product/semnaya-tonirovka-5-dlya-ba3-2101-2102-2103-2106-na-perednie-bokovye-stekla-1615308986/", "35": "https://www.ozon.ru/product/semnaya-tonirovka-35-dlya-ba3-2101-2102-2103-2106-na-perednie-bokovye-stekla-1615310365/", "15": "https://www.ozon.ru/product/semnaya-tonirovka-15-dlya-ba3-2101-2102-2103-2106-na-perednie-bokovye-stekla-1615312377/", "20": "https://www.ozon.ru/product/semnaya-tonirovka-20-dlya-ba3-2101-2102-2103-2106-na-perednie-bokovye-stekla-1615312473/", "50": "https://www.ozon.ru/product/semnaya-tonirovka-50-dlya-ba3-2101-2102-2103-2106-na-perednie-bokovye-stekla-1615312476/"}, "1": {"20": "https://www.ozon.ru/product/silikonovaya-tonirovka-20-dlya-lada-vaz-2105-2107-na-zadnie-stekla-mnogorazovaya-1614552684/", "5": "https://www.ozon.ru/product/silikonovaya-tonirovka-5-dlya-lada-vaz-2105-2107-na-zadnie-stekla-mnogorazovaya-1614553013/", "15": "https://www.ozon.ru/product/silikonovaya-tonirovka-15-dlya-lada-vaz-2105-2107-na-zadnie-stekla-mnogorazovaya-1614553103/"}, "2": {"5": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-2101-2105-2107-2106-5-na-lobovoe-steklo-1956935861/", "20": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-2101-2105-2107-2106-20-na-lobovoe-steklo-1956936451/", "15": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-2101-2105-2107-2106-15-na-lobovoe-steklo-1956936860/", "35": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-2101-2105-2107-2106-35-na-lobovoe-steklo-1959281169/", "50": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-2101-2105-2107-2106-50-na-lobovoe-steklo-1959282392/"}}, "LADA Granta · седан": {"1": {"5": "https://www.ozon.ru/product/silikonovaya-tonirovka-5-dlya-lada-vaz-granta-lada-granta-sedan-na-zadnie-stekla-mnogorazovaya-1614552325/", "15": "https://www.ozon.ru/product/silikonovaya-tonirovka-15-dlya-lada-vaz-granta-lada-granta-sedan-na-zadnie-stekla-mnogorazovaya-1614552898/", "20": "https://www.ozon.ru/product/silikonovaya-tonirovka-20-dlya-lada-vaz-granta-lada-granta-sedan-na-zadnie-stekla-mnogorazovaya-1614553312/"}, "0": {"15": "https://www.ozon.ru/product/semnaya-tonirovka-15-dlya-ba3-granta-kalina-1-i-2-na-perednie-bokovye-stekla-1615309726/", "35": "https://www.ozon.ru/product/semnaya-tonirovka-35-dlya-ba3-granta-kalina-1-i-2-na-perednie-bokovye-stekla-1615311557/", "5": "https://www.ozon.ru/product/semnaya-tonirovka-5-dlya-ba3-granta-kalina-1-i-2-na-perednie-bokovye-stekla-1615311893/", "20": "https://www.ozon.ru/product/semnaya-tonirovka-20-dlya-ba3-granta-kalina-1-i-2-na-perednie-bokovye-stekla-1615312763/", "50": "https://www.ozon.ru/product/semnaya-tonirovka-50-dlya-ba3-granta-kalina-1-i-2-na-perednie-bokovye-stekla-1615312850/"}, "2": {"5": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-kalina-2-granta-5-na-lobovoe-steklo-1956935500/", "15": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-kalina-2-granta-15-na-lobovoe-steklo-1956935619/", "20": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-kalina-2-granta-20-na-lobovoe-steklo-1956935969/", "35": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-kalina-2-granta-35-na-lobovoe-steklo-1959278316/", "50": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-vaz-kalina-2-granta-50-na-lobovoe-steklo-1959284631/"}}, "Hyundai Solaris II · 2017–2020": {"1": {"20": "https://www.ozon.ru/product/silikonovaya-tonirovka-20-dlya-hyundai-solaris-2-pokolenie-2017-2020-na-zadnie-stekla-mnogorazovaya-1614554005/", "5": "https://www.ozon.ru/product/silikonovaya-tonirovka-5-dlya-hyundai-solaris-2-pokolenie-2017-2020-na-zadnie-stekla-mnogorazovaya-1614554159/", "15": "https://www.ozon.ru/product/silikonovaya-tonirovka-15-dlya-hyundai-solaris-2-pokolenie-2017-2020-na-zadnie-stekla-mnogorazovaya-1614554464/"}, "0": {"5": "https://www.ozon.ru/product/semnaya-tonirovka-5-dlya-hyundai-solaris-2-pokolenie-2017-2020-na-perednie-bokovye-stekla-1615306547/", "20": "https://www.ozon.ru/product/semnaya-tonirovka-20-dlya-hyundai-solaris-2-pokolenie-2017-2020-na-perednie-bokovye-stekla-1615307471/", "15": "https://www.ozon.ru/product/semnaya-tonirovka-15-dlya-hyundai-solaris-2-pokolenie-2017-2020-na-perednie-bokovye-stekla-1615307611/", "35": "https://www.ozon.ru/product/semnaya-tonirovka-35-dlya-hyundai-solaris-2-pokolenie-2017-2020-na-perednie-bokovye-stekla-1615308787/", "50": "https://www.ozon.ru/product/semnaya-tonirovka-50-dlya-hyundai-solaris-2-pokolenie-2017-2020-na-perednie-bokovye-stekla-1615310716/"}, "2": {"5": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-hyundai-solaris-2-pokolenie-5-na-lobovoe-steklo-1956935514/", "20": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-hyundai-solaris-2-pokolenie-20-na-lobovoe-steklo-1956936058/", "15": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-hyundai-solaris-2-pokolenie-15-na-lobovoe-steklo-1956936417/", "35": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-hyundai-solaris-2-pokolenie-35-na-lobovoe-steklo-1959279216/", "50": "https://www.ozon.ru/product/semnaya-tonirovka-dlya-hyundai-solaris-2-pokolenie-50-na-lobovoe-steklo-1959282285/"}}}, second=2===2, $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 $('h1').innerHTML=second?'Примерьте <span>тонировку</span>':'Тонировка <span>для вашего авто</span>';
-$('.photos').append($('#picker'));
+$('.hero .photos').append($('#picker'));
 const select=$('select');Object.keys(data).forEach(n=>select.add(new Option(n,n)));
 const zones=['Передние боковые','Задние боковые','Лобовое','Заднее стекло'];
 let area=-1, shades=[15,15,15,15];
@@ -155,7 +227,16 @@ function setShade(n){
  if(area===-1) shades.fill(n); else shades[area]=n;
  render();
 }
-const proof={"20": "https://www.ozon.ru/product/silikonovaya-tonirovka-20-dlya-lada-vaz-2105-2107-na-zadnie-stekla-mnogorazovaya-1614552684/question/0192440d-8564-7eb4-a7b6-fc2ab7bb2420", "5": "https://www.ozon.ru/product/silikonovaya-tonirovka-5-dlya-lada-vaz-2105-2107-na-zadnie-stekla-mnogorazovaya-1614553013/question/0192440d-8564-7eb4-a7b6-fc2ab7bb2420", "15": "https://www.ozon.ru/product/silikonovaya-tonirovka-15-dlya-lada-vaz-2105-2107-na-zadnie-stekla-mnogorazovaya-1614553103/question/0192440d-8564-7eb4-a7b6-fc2ab7bb2420"};function render(){
+const proof={"20": "https://www.ozon.ru/product/silikonovaya-tonirovka-20-dlya-lada-vaz-2105-2107-na-zadnie-stekla-mnogorazovaya-1614552684/question/0192440d-8564-7eb4-a7b6-fc2ab7bb2420", "5": "https://www.ozon.ru/product/silikonovaya-tonirovka-5-dlya-lada-vaz-2105-2107-na-zadnie-stekla-mnogorazovaya-1614553013/question/0192440d-8564-7eb4-a7b6-fc2ab7bb2420", "15": "https://www.ozon.ru/product/silikonovaya-tonirovka-15-dlya-lada-vaz-2105-2107-na-zadnie-stekla-mnogorazovaya-1614553103/question/0192440d-8564-7eb4-a7b6-fc2ab7bb2420"};function compare(before){
+ document.body.classList.toggle('before',before);
+ $('#compare').setAttribute('aria-pressed',String(before));
+ const uniform=shades.every(v=>v===shades[0]);
+ $('#whole span').textContent=before?'Без плёнки':'Все стёкла'+(uniform?' · '+fmt(shades[0]):'');
+ $('#compare').setAttribute('aria-label',before?'Вернуть тонировку':'Показать без плёнки');
+}
+$('#compare').onclick=e=>compare(e.target.tagName==='EM'?e.target.textContent==='До':!$('.photos').classList.contains('before'));
+function render(){
+ compare(false);
  const car=data[select.value],uniform=shades.every(x=>x===shades[0]), current=area===-1?(uniform?shades[0]:null):shades[area];
  $('.pick b').textContent=select.value;
  const values=available(area);
@@ -168,6 +249,7 @@ const proof={"20": "https://www.ozon.ru/product/silikonovaya-tonirovka-20-dlya-l
  $('.hint').textContent=values.length?'Чем меньше процент, тем темнее плёнка':area===-1?'Нет общего процента для всех стёкол. Выберите отдельное фото.':'Для этой зоны в подборке нет плёнки.';
  targets.forEach((b,i)=>{
 
+  b.style.setProperty('--chip',({5:'#111722',15:'#293342',20:'#444d60',35:'#848fa1',50:'#bac1ce'})[shades[i]]||'#edf2fa');
   b.title=zones[i]+' · '+fmt(shades[i]);
   b.setAttribute('aria-label',b.title);
   b.querySelector('strong').textContent=shades[i]?fmt(shades[i]):'—';
@@ -178,7 +260,7 @@ const proof={"20": "https://www.ozon.ru/product/silikonovaya-tonirovka-20-dlya-l
   p.style.fillOpacity=targets[i].querySelector('path').style.fillOpacity=shades[i]?1-shades[i]/62:0;
  });
  $('#none').disabled=current===0;
- $('.note').hidden=!picker.hidden;
+ $('.note').hidden=true;
  let html='';
  function offer(index,v,label){
   if(!v)return;
@@ -191,11 +273,42 @@ const proof={"20": "https://www.ozon.ru/product/silikonovaya-tonirovka-20-dlya-l
  if(shades[1]===shades[3])offer(1,shades[1],'Задний комплект');
  else html+='<p>Задние стёкла идут комплектом. Для подбора выберите одинаковый процент для задних боковых и заднего стекла.</p>';
  if(select.selectedIndex===0&&shades[1]===shades[3]&&shades[1])html+='<small>В названии заднего комплекта указаны 2105 и 2107. <a style="display:inline;color:var(--accent);font-size:12px;border:0" role="button" tabindex="0" target="_blank" rel="noopener noreferrer">Продавец подтвердил совместимость с 2106 ↗</a></small>';
- $('#items').innerHTML=html||'<p>Выберите светопропускание, чтобы увидеть товары.</p>';
+ $('#items').innerHTML=html||'<p>Нажмите на фото стекла и выберите светопропускание.</p>';
+ const n=all('#items a[data-sku]').length;
+ $('#total').textContent=n+' '+(n===1?'товар':n?'товара':'товаров');
+ $('#chosen').textContent=select.value;
+ $('#clear').disabled=!shades.some(Boolean);
+ if(!wide.matches&&!n)$('footer').hidden=false;
+ $('.dock').classList.toggle('empty',!n);
+ $('#jump').setAttribute('aria-expanded',String(!$('footer').hidden));
 }
 $('#none').onclick=()=>setShade(0);
 
 const cars=[{"body": "car-0.png", "views": "car-1.png", "glass": ["M560 460 L649 321 Q663 300 678 295 L678 455 L621 455 Q580 411 577 460Z M690 289 Q697 281 911 279 L904 454 L690 456Z", "M943 278 L1182 280 L1182 452 L944 454Z M1192 282 Q1220 285 1236 318 L1299 451 L1192 452Z", "M494 212 L617 77 Q591 140 632 255 Q644 276 623 303 L534 432 Q509 461 485 408 Q450 323 494 212Z", "M1287 78 L1395 205 C1465 279 1482 418 1432 436 L1333 284 Q1324 272 1327 245 Q1334 166 1287 78Z"], "end": ["M151 328 L194 162 Q199 137 230 136 Q445 127 659 136 Q686 137 694 162 L736 330 Q740 346 718 346 L609 344 L490 314 L464 314 L392 321 L392 329 L514 326 L574 344 L387 344 L274 312 L247 312 L187 322 L188 329 L282 324 L357 344 L165 345 Q146 345 151 328Z", "M1025 352 L1067 163 Q1072 141 1105 140 Q1327 129 1554 141 Q1583 142 1590 165 L1634 352 Q1328 347 1025 352Z"], "boxes": ["509 246 450 238", "894 239 460 243", "76 48 734 388", "954 48 750 396"]}, {"body": "car-2.png", "views": "car-3.png", "glass": ["M554 450 Q674 343 745 300 Q798 266 948 258 L918 460 L632 474 Q613 398 554 450Z", "M1004 255 Q1140 250 1236 269 L1288 371 L1279 444 L989 458Z M1269 276 Q1330 313 1415 411 Q1433 442 1342 447Z", "M462 438 C337 402 350 280 481 222 Q645 114 725 93 Q666 159 739 262 L516 432 Q497 446 462 438Z", "M1277 91 Q1346 115 1459 191 C1541 244 1538 348 1494 391 Q1467 383 1398 322 Q1343 274 1298 252 Q1318 170 1277 91Z"], "end": ["M155 372 Q178 250 221 157 Q443 147 666 157 Q714 277 735 369 Q742 408 445 405 Q143 410 155 372Z", "M1059 377 Q1067 282 1104 182 Q1326 158 1557 182 Q1599 309 1602 377 Q1342 408 1059 377Z"], "boxes": ["476 197 545 288", "928 184 538 284", "71 75 744 393", "969 86 718 379"]}, {"body": "car-4.png", "views": "car-5.png", "glass": ["M566 444 Q730 319 815 292 Q905 260 1027 256 L990 440 L653 470 Q623 409 566 455Z", "M1078 255 Q1240 251 1346 286 L1374 338 L1366 404 L1069 433Z M1370 291 L1490 361 Q1460 383 1425 393Z", "M446 449 C345 399 375 253 469 201 Q652 95 751 70 Q723 147 776 252 L492 442 Q473 454 446 449Z", "M1334 78 Q1432 104 1543 155 C1620 198 1671 326 1636 361 Q1605 357 1573 341 L1376 236 Q1371 124 1334 78Z"], "end": ["M141 343 Q156 267 213 153 Q219 145 231 144 Q439 127 653 143 Q673 143 679 159 Q734 280 747 344 Q746 356 705 354 Q420 360 159 351 Q142 350 141 343Z", "M1045 313 Q1069 220 1095 164 Q1099 159 1110 157 Q1320 134 1553 157 Q1564 158 1569 171 Q1604 264 1615 314 Q1614 323 1587 323 L1073 323 Q1047 323 1045 313Z"], "boxes": ["487 191 601 318", "956 179 595 314", "69 51 750 396", "972 47 718 379"]}];
+const wide=matchMedia('(min-width:900px)');
+const controls=$('.controls');
+const heading=document.createElement('div');
+heading.className='zonesTitle';
+heading.innerHTML='<h2>Выберите стёкла</h2><button id="clear">Снять плёнку</button>';
+function layout(){
+ const grid=wide.matches?controls:$('.hero .photos');
+ grid.append(heading,...targets);
+ if(!picker.hidden)(area===-1?photos[0]:targets[area|1]).after(picker);
+}
+layout();
+wide.onchange=layout;
+$('#clear').onclick=()=>{shades.fill(0);picker.hidden=true;area=-1;render()};
+$('#jump').onclick=()=>{
+ $('footer').hidden=false;
+ $('#jump').setAttribute('aria-expanded','true');
+ const dest=$('footer h2');
+ dest.focus({preventScroll:true});
+ dest.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
+};
+$('.hero').append($('.dock'));
+function updateSummary(){ $('footer').hidden=!wide.matches; }
+updateSummary();
+wide.addEventListener('change',updateSummary);
 function loadCar(){
  const c=cars[select.selectedIndex];
  $('#fullcar').setAttribute('href',c.body);
