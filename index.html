@@ -1,4 +1,5 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>АльфаТон • ВАЗ-2106, Granta и Solaris</title>
+
 <link rel="preload" as="image" href="car-0.webp" fetchpriority="high">
 <style>
 *{box-sizing:border-box}body{margin:0;font:15px Arial,sans-serif;background:var(--bg);color:var(--ink);--bg:#101113;--ink:#fafafa;--muted:#a6a7ac;--card:#1c1e21;--line:#343539;--accent:#ff7635;--active:#2e211c;--cta:#101113}
@@ -222,38 +223,7 @@ body.d2{max-width:1390px}
 .d2 .hero{top:10px}
 }
 @media(max-width:360px){#compare em{padding:10px 12px}.hero #whole span{font-size:12px}.d2 .intro .pick{gap:6px;padding:0 10px}}
-.studio #whole:before{
- content:"";position:absolute;z-index:-1;inset:0 auto auto -3.5%;width:107%;aspect-ratio:2;pointer-events:none;
- background:
- radial-gradient(ellipse 8% 1.8% at var(--front,18.5% 95.7%),#10111af2 10%,#15151bc2 38%,transparent 100%),
- radial-gradient(ellipse 8% 1.8% at var(--rear,76% 95.1%),#10111af2 10%,#15151bc2 38%,transparent 100%),
- radial-gradient(ellipse 47% 12% at 49% 86%,#15171d95 15%,#1b1d235c 60%,transparent 100%),
- radial-gradient(ellipse 48% 7% at 49% 92%,#34363c38 30%,transparent 100%);
-}
-
 .studio header{position:relative;z-index:2}
-.studio .hero{isolation:isolate;--rise:58px}
-.studio .hero:before{
- content:"";pointer-events:none;position:absolute;z-index:-1;
- inset:calc(-1 * var(--rise)) 0 auto;
- height:calc(var(--ground) + var(--rise));
- --edge:calc(var(--horizon) + var(--rise));
- background:linear-gradient(180deg,
- #fcfeff 0%, #f8fcff 19%, #f1f8ff 33%,
- #e4f2ff calc(var(--edge) - 10%),
- #dfeefc calc(var(--edge) - 5%),
- #dcecfb calc(var(--edge) - 2%),
- #dbebfa var(--edge),
- #dcecfb calc(var(--edge) + 2%),
- #e2f0fc calc(var(--edge) + 5%),
- #ebf5ff calc(var(--edge) + 10%),
- #f1f8fe calc(var(--edge) + 16%),
- var(--bg) 100%);
-}
-@media(min-width:900px){
- .studio .hero{--rise:100px}
- .studio .hero:before{left:-12%;right:-3%;mask-image:linear-gradient(90deg,transparent,#000 11%,#000 90%,transparent)}
-}
 body.d2{--gutter:clamp(16px,5vw,24px);--column:min(600px,100% - 2 * var(--gutter));--gap:12px;font-variant-numeric:tabular-nums}
 .d2 .photos{gap:var(--gap);grid-template-columns:repeat(2,minmax(0,1fr))}
 .d2 .intro h1{line-height:1.1;letter-spacing:-.05em;font-weight:650;text-wrap:balance}
@@ -315,29 +285,19 @@ body.d2{--gutter:clamp(16px,5vw,24px);--column:min(600px,100% - 2 * var(--gutter
  .d2 .hero .photos #whole{padding-bottom:64px}
  .zonesTitle{margin:0 0 -6px}
 }
-body[data-vehicle="1"]{--front:20.1% 95.7%;--rear:77.4% 95.7%}
-body[data-vehicle="2"]{--front:20.8% 98.2%;--rear:80.5% 95.7%}
-body:is([data-vehicle="1"],[data-vehicle="2"]) #whole:before{
- background:
- radial-gradient(ellipse 6% 1.7% at var(--front),#080b11ed 15%,#161d2780 53%,transparent),
- radial-gradient(ellipse 6% 1.7% at var(--rear),#080b11ed 15%,#161d2780 53%,transparent),
- radial-gradient(ellipse 16% 4% at 24% 95%,#29303855,transparent),
- radial-gradient(ellipse 16% 4% at 76% 94%,#29303855,transparent),
- radial-gradient(ellipse 50% 12% at 50% 87%,#111823a8 15%,#17202e59 68%,transparent),
- radial-gradient(ellipse 48% 7% at 50% 93%,#28333e59 30%,transparent);
-}
-
 /* Keep each photo and its film together, including the SVG use copies. */
 .photos svg.pending{opacity:0}
-.studio #whole:has(svg.pending):before{visibility:hidden}
-#whole:has(svg.pending){background:linear-gradient(transparent, #ffffff44, transparent)}
+#whole svg{overflow:visible}
+.ground{display:none}
+[data-vehicle="0"] .v0,[data-vehicle="1"] .v1,[data-vehicle="2"] .v2{display:inline}
+
 #photoStatus{grid-column:1/-1;text-align:center;color:var(--muted);font-size:14px}
 #photoStatus:not(:has(button)){grid-row:1;place-self:center;transform:translateY(-26px);pointer-events:none;z-index:1}
 #photoStatus button{color:var(--accent);padding:10px}
 </style>
 <body class="d2"><div style="background:#eff5ff;color:#234991;text-align:center;font-size:13px;padding:9px">Демо для согласования · Переходы на Ozon отключены</div><header><div class="logo"><i></i>АльфаТон</div><small style="margin-left:auto;margin-right:12px;color:#245af3;background:#eff4ff;padding:5px 9px;border-radius:14px">Демо</small><button id="menu" aria-label="Как пользоваться каталогом"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.4"/></svg></button></header>
 <main><div class="hero"><div class="intro"><h1></h1><label class="pick"><svg class="sedan" viewBox="0 0 32 22" aria-hidden="true"><path d="M5 16H2v-5l6-2 4-5h9l5 5 4 2v5h-3M11 16h10M8 9h18M17 4v5"/><circle cx="8" cy="16" r="3"/><circle cx="24" cy="16" r="3"/></svg><b></b><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Автомобиль"></select></label></div>
-<div class="photos"><button id="whole" aria-label="Все стёкла"><svg class="pending" viewBox="0 0 1774 887"><g id="scene"><image id="fullcar" width="1774" height="887"/><path d="M566 444 Q730 319 815 292 Q905 260 1027 256 L990 440 L653 470 Q623 409 566 455Z"/><path d="M1078 255 Q1240 251 1346 286 L1374 338 L1366 404 L1069 433Z M1370 291 L1490 361 Q1460 383 1425 393Z"/><path d="M446 449 C345 399 375 253 469 201 Q652 95 751 70 Q723 147 776 252 L492 442 Q473 454 446 449Z"/><path d="M1334 78 Q1432 104 1543 155 C1620 198 1671 326 1636 361 Q1605 357 1573 341 L1376 236 Q1371 124 1334 78Z"/></g></svg><span>Все стёкла</span></button><div id="photoStatus" role="status" hidden></div><div class="comparison"><b>Сравнить</b><button id="compare" aria-label="Показать без плёнки" aria-pressed="false"><em>До</em><em>После</em></button></div><button class="target"><svg class="pending" viewBox="487 191 601 318"><use href="#scene"/><path d="M566 444 Q730 319 815 292 Q905 260 1027 256 L990 440 L653 470 Q623 409 566 455Z" style="display:none"/></svg><span>Передние боковые<strong></strong></span></button><button class="target"><svg class="pending" viewBox="956 179 595 314"><use href="#scene"/><path d="M1078 255 Q1240 251 1346 286 L1374 338 L1366 404 L1069 433Z M1370 291 L1490 361 Q1460 383 1425 393Z" style="display:none"/></svg><span>Задние боковые<strong></strong></span></button><button class="target"><svg class="pending" viewBox="69 51 750 396"><image id="pic2" width="1774" height="887"/><path d="M141 343 Q156 267 213 153 Q219 145 231 144 Q439 127 653 143 Q673 143 679 159 Q734 280 747 344 Q746 356 705 354 Q420 360 159 351 Q142 350 141 343Z" style="display:inline"/></svg><span>Лобовое<strong></strong></span></button><button class="target"><svg class="pending" viewBox="972 47 718 379"><use href="#pic2"/><path d="M1045 313 Q1069 220 1095 164 Q1099 159 1110 157 Q1320 134 1553 157 Q1564 158 1569 171 Q1604 264 1615 314 Q1614 323 1587 323 L1073 323 Q1047 323 1045 313Z" style="display:inline"/></svg><span>Заднее стекло<strong></strong></span></button></div><p class="note">Нажмите на фото и выберите светопропускание</p></div>
+<div class="photos"><button id="whole" aria-label="Все стёкла"><svg class="pending" viewBox="0 0 1774 887"><defs><filter id="soft4" x="-50%" y="-200%" width="200%" height="500%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter><filter id="soft12" x="-50%" y="-200%" width="200%" height="500%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="12"/></filter><filter id="soft25" x="-50%" y="-200%" width="200%" height="500%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="25"/></filter></defs><g class="ground v0" fill="#12151c"><path d="M95 658L1615 635L1670 740Q1664 778 1348 841L330 845Q96 806 95 658Z" opacity=".29" filter="url(#soft25)"/><path d="M180 680L1550 650L1540 779L1348 835L330 838L175 764Z" opacity=".35" filter="url(#soft25)"/><g transform="translate(330 851)"><ellipse cy="-9" rx="140" ry="20" opacity=".52" filter="url(#soft12)"/><path d="M-95 -5Q-88 -16 -49 -24H60L99 -5Q60 6 -57 4Z" fill="#090a0d" opacity=".87" filter="url(#soft4)"/><ellipse cy="-1" rx="63" ry="4" fill="#0c0d11"/></g><g transform="translate(1348 848)"><ellipse cy="-9" rx="140" ry="20" opacity=".52" filter="url(#soft12)"/><path d="M-95 -5Q-88 -16 -49 -24H60L99 -5Q60 6 -57 4Z" fill="#090a0d" opacity=".87" filter="url(#soft4)"/><ellipse cy="-1" rx="63" ry="4" fill="#0c0d11"/></g></g><g class="ground v1" fill="#12151c"><path d="M95 658L1615 635L1670 740Q1664 778 1376 843L356 843Q96 806 95 658Z" opacity=".29" filter="url(#soft25)"/><path d="M180 680L1550 650L1540 779L1376 837L356 836L175 764Z" opacity=".35" filter="url(#soft25)"/><g transform="translate(356 849)"><ellipse cy="-9" rx="140" ry="20" opacity=".52" filter="url(#soft12)"/><path d="M-95 -5Q-88 -16 -49 -24H60L99 -5Q60 6 -57 4Z" fill="#090a0d" opacity=".87" filter="url(#soft4)"/><ellipse cy="-1" rx="63" ry="4" fill="#0c0d11"/></g><g transform="translate(1376 850)"><ellipse cy="-9" rx="140" ry="20" opacity=".52" filter="url(#soft12)"/><path d="M-95 -5Q-88 -16 -49 -24H60L99 -5Q60 6 -57 4Z" fill="#090a0d" opacity=".87" filter="url(#soft4)"/><ellipse cy="-1" rx="63" ry="4" fill="#0c0d11"/></g></g><g class="ground v2" fill="#12151c"><path d="M95 658L1615 635L1670 740Q1664 778 1431 843L370 866Q96 806 95 658Z" opacity=".29" filter="url(#soft25)"/><path d="M180 680L1550 650L1540 779L1431 837L370 859L175 764Z" opacity=".35" filter="url(#soft25)"/><g transform="translate(370 872)"><ellipse cy="-9" rx="140" ry="20" opacity=".52" filter="url(#soft12)"/><path d="M-95 -5Q-88 -16 -49 -24H60L99 -5Q60 6 -57 4Z" fill="#090a0d" opacity=".87" filter="url(#soft4)"/><ellipse cy="-1" rx="63" ry="4" fill="#0c0d11"/></g><g transform="translate(1431 850)"><ellipse cy="-9" rx="140" ry="20" opacity=".52" filter="url(#soft12)"/><path d="M-95 -5Q-88 -16 -49 -24H60L99 -5Q60 6 -57 4Z" fill="#090a0d" opacity=".87" filter="url(#soft4)"/><ellipse cy="-1" rx="63" ry="4" fill="#0c0d11"/></g></g><g id="scene"><image id="fullcar" width="1774" height="887"/><path d="M566 444 Q730 319 815 292 Q905 260 1027 256 L990 440 L653 470 Q623 409 566 455Z"/><path d="M1078 255 Q1240 251 1346 286 L1374 338 L1366 404 L1069 433Z M1370 291 L1490 361 Q1460 383 1425 393Z"/><path d="M446 449 C345 399 375 253 469 201 Q652 95 751 70 Q723 147 776 252 L492 442 Q473 454 446 449Z"/><path d="M1334 78 Q1432 104 1543 155 C1620 198 1671 326 1636 361 Q1605 357 1573 341 L1376 236 Q1371 124 1334 78Z"/></g></svg><span>Все стёкла</span></button><div id="photoStatus" role="status" hidden></div><div class="comparison"><b>Сравнить</b><button id="compare" aria-label="Показать без плёнки" aria-pressed="false"><em>До</em><em>После</em></button></div><button class="target"><svg class="pending" viewBox="487 191 601 318"><use href="#scene"/><path d="M566 444 Q730 319 815 292 Q905 260 1027 256 L990 440 L653 470 Q623 409 566 455Z" style="display:none"/></svg><span>Передние боковые<strong></strong></span></button><button class="target"><svg class="pending" viewBox="956 179 595 314"><use href="#scene"/><path d="M1078 255 Q1240 251 1346 286 L1374 338 L1366 404 L1069 433Z M1370 291 L1490 361 Q1460 383 1425 393Z" style="display:none"/></svg><span>Задние боковые<strong></strong></span></button><button class="target"><svg class="pending" viewBox="69 51 750 396"><image id="pic2" width="1774" height="887"/><path d="M141 343 Q156 267 213 153 Q219 145 231 144 Q439 127 653 143 Q673 143 679 159 Q734 280 747 344 Q746 356 705 354 Q420 360 159 351 Q142 350 141 343Z" style="display:inline"/></svg><span>Лобовое<strong></strong></span></button><button class="target"><svg class="pending" viewBox="972 47 718 379"><use href="#pic2"/><path d="M1045 313 Q1069 220 1095 164 Q1099 159 1110 157 Q1320 134 1553 157 Q1564 158 1569 171 Q1604 264 1615 314 Q1614 323 1587 323 L1073 323 Q1047 323 1045 313Z" style="display:inline"/></svg><span>Заднее стекло<strong></strong></span></button></div><p class="note">Нажмите на фото и выберите светопропускание</p></div>
 <section><div class="photos controls"></div><div class="pct" id="picker" hidden><div class="row"><b id="selected" aria-live="polite"></b><button id="none">Без плёнки</button></div><div class="shade"></div><div class="hint">Чем меньше процент, тем темнее плёнка</div></div></section></main>
 <footer><h2 tabindex="-1">Ваш выбор</h2><p id="chosen"></p><div id="items" aria-live="polite"></div><button class="wb" disabled>Wildberries <span>Скоро</span></button></footer>
 <div class="dock"><div><b id="total" aria-live="polite"></b><small>В подборке</small></div><button id="jump">К товарам <span>↓</span></button></div><dialog><h2>Подбор тонировки</h2><p>Нажмите на крупный план стекла и выберите процент. Для одинакового оттенка по кругу нажмите на общую фотографию. Кнопка «Без плёнки» снимает тонировку с выбранной зоны.</p><p>Задние боковые и заднее стекло в каталоге представлены общим комплектом. Примерка иллюстративная.</p><p>ВАЗ-2106, LADA Granta седан и Hyundai Solaris II до рестайлинга. Изображение иллюстративное. Перед заказом сверьте кузов и комплектацию на Ozon.</p><button class="buy">Вернуться к подбору</button></dialog>
@@ -349,7 +309,7 @@ const select=$('select');Object.keys(data).forEach(n=>select.add(new Option(n,n)
 const zones=['Передние боковые','Задние боковые','Лобовое','Заднее стекло'];
 let area=-1, shades=[15,15,15,15];
 const fmt=v=>v?v+'%':'Без плёнки';
-const paths=all('#whole path'),targets=all('.target');
+const paths=all('#scene path'),targets=all('.target');
 const picker=$('#picker'), photos=[$('#whole'),...targets];
 function available(i){
  const car=data[select.value];
@@ -458,15 +418,6 @@ $('.hero').append($('.dock'));
 function updateSummary(){ $('footer').hidden=!wide.matches; }
 updateSummary();
 wide.addEventListener('change',updateSummary);
-const studioHero=$('.hero'), studioImage=$('#whole svg');
-function alignStudio(){
- const photo=studioImage.getBoundingClientRect();
- const y=photo.top-studioHero.getBoundingClientRect().top;
- studioHero.style.setProperty('--horizon',(y+photo.height*(select.selectedIndex===0 ? .28 : .16))+'px');
- studioHero.style.setProperty('--ground',(y+photo.height*1.13)+'px');
-}
-const studioObserver=new ResizeObserver(alignStudio);
-[studioImage,$('.intro'),studioHero].forEach(el=>studioObserver.observe(el));
 const photoStatus=$('#photoStatus');
 const sideViews=[photos[0],targets[0],targets[1]];
 const endViews=targets.slice(2);
@@ -504,7 +455,7 @@ function loadPhotos(car){
 function loadCar(){
  const c=cars[select.selectedIndex];document.body.classList.add('studio');
  document.body.dataset.vehicle=select.selectedIndex;
- alignStudio();
+
  loadPhotos(c);
  paths.forEach((p,i)=>{
    p.setAttribute('d',c.glass[i]);
